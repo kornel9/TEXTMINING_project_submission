@@ -1,0 +1,16 @@
+cause,1,3,5,7
+pop_kormanyinfo,0.995,0.511,0.155,0.383
+pop_lazarinfo,0.667,0.954,0.881,0.447
+pop_magyar_peter,0.845,0.979,0.435,0.215
+pop_origo,0.505,0.411,0.617,0.667
+pop_telex,0.582,0.674,0.872,0.509
+sent_kormanyinfo,0.938,0.162,0.242,0.558
+sent_lazarinfo,0.688,0.967,0.964,0.81
+sent_magyar_peter,0.615,0.443,0.46,0.714
+sent_origo,0.098,0.195,0.316,0.408
+sent_telex,0.823,0.743,0.284,0.405
+thr_kormanyinfo,0.313,0.543,0.081,0.127
+thr_lazarinfo,0.064,0.134,0.264,0.467
+thr_magyar_peter,0.066,0.204,0.269,0.341
+thr_origo,0.828,0.901,0.957,0.85
+thr_telex,0.026,0.137,0.313,0.425

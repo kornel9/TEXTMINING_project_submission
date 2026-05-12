@@ -1,0 +1,27 @@
+# Internal team docs (not for submission)
+paper/HOW_TO_FINALIZE.md
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local venvs
+.venv/
+venv/
+
+# Secrets (just in case)
+.anthropic_key
+*.env

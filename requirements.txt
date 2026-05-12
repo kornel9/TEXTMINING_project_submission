@@ -1,0 +1,41 @@
+# Python 3.11. Tested on Windows 11 (Anaconda) and Linux. After install, register
+# the kernel for the notebooks with `python -m ipykernel install --user --name tm`.
+
+# Core
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
+seaborn==0.13.2
+openpyxl==3.1.5
+
+# Stats and classical ML
+statsmodels==0.14.4
+scikit-learn==1.5.2
+xgboost==2.1.3
+shap==0.46.0
+
+# NLP and transformers
+torch==2.2.2
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece==0.1.99
+protobuf<5
+sentence-transformers>=3.0
+bertopic>=0.16
+umap-learn>=0.5
+hdbscan>=0.8
+huspacy>=0.5
+accelerate>=0.30
+
+# Notebook tooling
+jupyter
+nbconvert
+ipykernel
+
+# Data collection (only needed to re-run the source scrapers in src/build_*.py;
+# not needed to reproduce the notebooks from data_clean/)
+# yt-dlp
+# trafilatura>=1.12
+# beautifulsoup4>=4.12
+# youtube-transcript-api
